@@ -1,5 +1,19 @@
 <div align="center">
 
+🍇 **葡叶酱 · VineTurtle Studio**
+
+# Java-PDF-Scanner-Enhancer
+
+扫描 PDF / 书页的转图与增强工具（旧版，现由 PageDesk 接替）
+
+`文档处理` · `旧版` · `Java + Maven`
+
+</div>
+
+---
+
+<div align="center">
+
 # Java PDF Scanner Enhancer
 
 **把扫描版 PDF 逐页转成图片，并按页面类型分别做增强处理**
